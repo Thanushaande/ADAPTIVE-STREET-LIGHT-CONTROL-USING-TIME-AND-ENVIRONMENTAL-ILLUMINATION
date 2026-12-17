@@ -82,18 +82,16 @@ The system continuously monitors time and surrounding light conditions. The LPC2
 The following table describes the different source files and their functions in the project.
 | File | Description |
 |---|---|
-| `main.c` | Main application and system control |
+| `main_l.c` | Main application and system control |
 | `adc_l.c` / `adc_l.h` | ADC configuration and analog-to-digital conversion |
 | `adc_defines.h` | ADC-related macro definitions |
-| `ldr.c` / `ldr.h` | LDR sensor interfacing and light intensity measurement |
-| `rtc.c` / `rtc.h` | Real-Time Clock configuration and operations |
+| `ldr_l.c` / `ldr.h` | LDR sensor interfacing and light intensity measurement |
+| `rtc_l.c` / `rtc.h` | Real-Time Clock configuration and operations |
 | `lcd_l.c` / `lcd_l.h` | LCD interfacing and display operations |
 | `lcd_defines_l.h` | LCD-related macro definitions |
 | `kpm_l.c` / `kpm_l.h` | 4x4 matrix keypad interfacing |
 | `kpm_defines.h` | Keypad-related macro definitions |
 | `int_l.c` / `int_l.h` | External interrupt (EINT0) configuration and handling |
-| `menu.c` / `menu.h` | Menu handling and user interaction |
-| `switching.c` / `switching.h` | Automatic street light switching control |
 | `delay_l.c` / `delay_l.h` | Delay functions |
 | `defines_l.h` | Common macro definitions |
 | `types.h` | User-defined data type definitions |
