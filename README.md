@@ -27,7 +27,8 @@ The Adaptive Street Light Control Using Time and Environmental Illumination is a
 - Proteus Design Suite
 - ARM7 Microcontroller
 ## 5.Block Diagram
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f00d891d-9ea2-4d18-b38e-6406479ddf37" />
+<img width="1536" height="1024" alt="block_diagram" src="https://github.com/user-attachments/assets/d9bba55a-a8ec-47f4-9807-c36e18ab08c3" />
+
 
 ## 6. Pin Configuration
 
